@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T05:58:01.328023+00:00",
+  "generated_at": "2026-12-19T11:50:40.502390+00:00",
   "daily": [
     {
       "date": "2025-10-27",
@@ -8734,7 +8734,7 @@
       "solar_reduction": 0.0,
       "heat_index": 49.0,
       "frost_day": 0,
-      "updated_at": "2026-12-19T05:58:01.318751+00:00",
+      "updated_at": "2026-12-19T11:50:40.488297+00:00",
       "source": "live"
     },
     {
@@ -8755,7 +8755,7 @@
       "solar_reduction": 0.0,
       "heat_index": 59.5,
       "frost_day": 0,
-      "updated_at": "2026-12-19T05:58:01.318871+00:00",
+      "updated_at": "2026-12-19T11:50:40.488457+00:00",
       "source": "live"
     },
     {
@@ -8776,7 +8776,7 @@
       "solar_reduction": 0.0,
       "heat_index": 65.8,
       "frost_day": 0,
-      "updated_at": "2026-12-19T05:58:01.318933+00:00",
+      "updated_at": "2026-12-19T11:50:40.488519+00:00",
       "source": "live"
     }
   ]
