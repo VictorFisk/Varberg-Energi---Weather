@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T04:39:53.463412+00:00",
+  "generated_at": "2026-12-21T12:43:33.767483+00:00",
   "daily": [
     {
       "date": "2025-10-27",
@@ -8776,7 +8776,7 @@
       "solar_reduction": 0.0,
       "heat_index": 65.8,
       "frost_day": 0,
-      "updated_at": "2026-12-21T04:39:53.453813+00:00",
+      "updated_at": "2026-12-21T12:43:33.758724+00:00",
       "source": "live"
     },
     {
@@ -8797,7 +8797,7 @@
       "solar_reduction": 0.0,
       "heat_index": 61.4,
       "frost_day": 0,
-      "updated_at": "2026-12-21T04:39:53.453929+00:00",
+      "updated_at": "2026-12-21T12:43:33.758849+00:00",
       "source": "live"
     },
     {
@@ -8818,7 +8818,28 @@
       "solar_reduction": 0.0,
       "heat_index": 66.2,
       "frost_day": 0,
-      "updated_at": "2026-12-21T04:39:53.453969+00:00",
+      "updated_at": "2026-12-21T12:43:33.758887+00:00",
+      "source": "live"
+    },
+    {
+      "date": "2026-12-21",
+      "week": 52,
+      "year": 2026,
+      "temp_mean": 3.0,
+      "temp_min": 3.0,
+      "temp_max": 3.0,
+      "wind_mean": 0.0,
+      "wind_max": 0.0,
+      "precip_sum": 0.0,
+      "humidity_mean": 0.0,
+      "solar_mean": 0.0,
+      "solar_max": 0.0,
+      "hdd": 14.0,
+      "wind_addition": 0.0,
+      "solar_reduction": 0.0,
+      "heat_index": 67.2,
+      "frost_day": 0,
+      "updated_at": "2026-12-21T12:43:33.758920+00:00",
       "source": "live"
     }
   ]
